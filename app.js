@@ -1,7 +1,7 @@
 /* Opening page: frames the app and keeps this device's login. Holds no app data. */
 (function () {
   var APP = 'https://script.google.com/macros/s/AKfycbyP9dK4q0DF9naRburSz_n0xf09eE-g8i8DdFpXvy4M3ticLGcJg4ZbwfQWq7urka7I/exec?w=1';
-  var KEYS = ['t400', 't400login', '400theme', '400seen'];
+  var KEYS = ['t400', 't400login', '400theme', '400seen', '400look', '400who'];
   var FROM = /^https:\/\/n-[a-z0-9]+-[a-z0-9]+-script\.googleusercontent\.com$/;
   if (window.top !== window.self) return;
   function get(k) { try { return localStorage.getItem('app400:' + k); } catch (e) { return null; } }
